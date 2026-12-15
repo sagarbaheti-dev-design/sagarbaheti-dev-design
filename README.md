@@ -42,5 +42,3 @@ The repositories below are reference builds. Each one runs on its own with a fic
 - A short discovery call, then a written plan with fixed milestones
 - Built in your tenant or repo, with your permissions, without copying your data out
 - Documentation your team can maintain, and a recorded walkthrough
-
-**Contact:** [Upwork profile link]
